@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "security-hero",
+      "description": "Abstract technical background with digital security elements",
+      "imageUrl": "https://images.unsplash.com/photo-1760199789463-b523db55dd8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjeWJlcnNlY3VyaXR5JTIwdGVjaG5pY2FsfGVufDB8fHx8MTc3MjQxNzQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cybersecurity technical"
+    }
+  ]
+}

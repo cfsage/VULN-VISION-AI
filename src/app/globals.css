@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 11% 10%;
+    --foreground: 210 20% 98%;
+    --card: 216 11% 12%;
+    --card-foreground: 210 20% 98%;
+    --popover: 216 11% 10%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 214 82% 64%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 190 87% 60%;
+    --secondary-foreground: 216 11% 10%;
+    --muted: 216 11% 18%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 190 87% 60%;
+    --accent-foreground: 216 11% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 216 11% 20%;
+    --input: 216 11% 20%;
+    --ring: 214 82% 64%;
+    --radius: 0.75rem;
+    --chart-1: 214 82% 64%;
+    --chart-2: 190 87% 60%;
+    --chart-3: 160 60% 45%;
+    --chart-4: 30 80% 55%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-primary/30 selection:text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.glass-panel {
+  @apply bg-card/50 backdrop-blur-md border border-white/5;
+}
+
+.scanner-line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, hsl(var(--secondary)), transparent);
+  animation: scan 3s linear infinite;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+}
+
+@keyframes scan {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(100vh); }
+}
+
+.code-font {
+  font-family: var(--font-code);
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
